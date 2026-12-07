@@ -1,4 +1,4 @@
-package org.example.music;
+package org.example.first;
 
 public class RockMusic implements Music {
     @Override

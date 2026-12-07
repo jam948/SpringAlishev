@@ -1,4 +1,4 @@
-package org.example.music;
+package org.example.first;
 
 public interface Music {
     String getSong();
